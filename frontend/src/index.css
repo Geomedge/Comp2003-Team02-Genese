@@ -1,0 +1,33 @@
+html{
+    font-family:'Outfit', sans-serif;
+    font-optical-sizing: auto;
+    color: #FFF;
+}
+
+body{
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(150deg in oklab, #373169 0%, #2c226b 100%);
+    background-color: #222;
+    margin:0;
+    background-size: cover;
+    min-height: 100vh;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+h1{
+    margin:2px;
+}
+
+/* Testing Elements */
+#box{
+    background-color: #222;
+    display: inline-flex;
+    width:20%;
+    margin:10px;
+}
+
+#container{
+    display:flex;
+}
