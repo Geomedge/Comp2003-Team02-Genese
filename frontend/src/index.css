@@ -7,7 +7,7 @@ html{
 body{
     height: 100%;
     width: 100%;
-    background-image: linear-gradient(150deg in oklab, #373169 0%, #2c226b 100%);
+    background-image: linear-gradient(150deg in oklab, #4b448a 0%, #242424 100%);
     background-color: #222;
     margin:0;
     background-size: cover;
@@ -24,10 +24,24 @@ h1{
 #box{
     background-color: #222;
     display: inline-flex;
-    width:20%;
-    margin:10px;
+    flex-direction: column;
+    width:30%;
+    border-radius: 8px;
 }
 
-#container{
+#box h2{
+    text-align: center;
+    margin-top:15px;
+}
+
+#box p{
+    margin:5px;
+}
+
+.container{
     display:flex;
+    width:100%;
+    justify-content: center;
+    align-items:center;
+    gap:12px;
 }
