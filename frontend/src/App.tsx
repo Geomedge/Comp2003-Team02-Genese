@@ -1,32 +1,18 @@
-interface BoxText {
-	title: string,
-	content: string;
-}
-
-
-function Box({title, content }: BoxText) {
-	return (
-		<div id="box">
-			<h2>{title}</h2>
-			<p>{content}</p>
-		</div>
-	)
-}
-
+import { HashRouter as Router, Routes, Route } from "react-router-dom"
+import { Dashboard } from "./Pages/dashboard"
+import { Home } from "./Pages/home"
+import { Inventory } from "./Pages/inventory"
 
 function App() {
-	return ( /* Testing Elements */
-    	<div>
-      		<h1>Dashboard</h1>
-			<h2>Key Metrics</h2>
-			<div className="container">
-				<Box title="Productivity" content="Hello!" />
-				<Box title="Current Stages" content="Hello!"/>
-				<Box title="Inventory" content="Hello!"/>
-			</div>
-    	</div>
-		
-  	)
+	return(
+		<Router>
+			<Routes>
+				<Route path="/" element={<Home/>}/>
+				<Route path="/Dashboard" element={<Dashboard/>}/>
+				<Route path="/Inventory" element={<Inventory/>}/>
+			</Routes>
+		</Router>
+	)
 }
 
 export default App
